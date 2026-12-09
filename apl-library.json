@@ -1,20 +1,20 @@
 {
-  "name": "jschon",
-  "package": "jschon",
-  "version": "1.0.0",
-  "title": "مكتبة jschon — مكتبة jschon للغة APL للغة APL",
-  "description": "مكتبة jschon للغة APL. كلمات عربية للغة APL تلف حزمة jschon.",
-  "entry": "jschon_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jschon"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jschon"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jschon"
+ "name": "jschon",
+ "package": "jschon",
+ "version": "1.0.0",
+ "title": "مكتبة jschon للغة APL",
+ "description": "مكتبة jschon للغة APL. كلمات عربية للغة APL تلف حزمة jschon.",
+ "entry": "jschon_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jschon"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jschon"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jschon"
 }
