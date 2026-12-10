@@ -3,7 +3,7 @@
  "package": "jschon",
  "version": "1.0.0",
  "title": "مكتبة jschon للغة APL",
- "description": "مكتبة jschon للغة APL. كلمات عربية للغة APL تلف حزمة jschon.",
+ "description": "التحقق من مخططات JSON بأسماء عربية: بناء الفهارس وصيغ المخرجات.",
  "entry": "jschon_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
